@@ -8,7 +8,7 @@ SRC_URI = "git://github.com/Div0002/assignment-4.git;protocol=https;branch=main"
 
 PV = "1.0+git${SRCPV}"
 
-SRCREV = "e25c42dbf9a06f51447b3288acad1c14e3eb804d"
+SRCREV = "bd148676b4d36392396823f87f8bf3cc53c01c59"
 
 S = "${UNPACKDIR}/aesd-assignments-1.0+git/server"
 

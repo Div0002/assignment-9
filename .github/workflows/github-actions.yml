@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   full-test:
-    runs-on: [self-hosted, linux, x64, assignment8]
+    runs-on: [self-hosted, linux, x64, assignment9]
 
     env:
       DL_DIR: /mnt/yocto-storage/yocto-assignment7-downloads
